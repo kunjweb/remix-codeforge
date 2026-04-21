@@ -1,0 +1,7 @@
+{
+  "name": "Remix: CodeForge AI",
+  "description": "A high-performance AI coding assistant for writing, debugging, and optimizing HTML, CSS, and JavaScript.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
